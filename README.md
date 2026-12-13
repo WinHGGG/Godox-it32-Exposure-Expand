@@ -1,3 +1,5 @@
+这是一个玩具项目，完善的项目为[神牛lab](https://github.com/shengmojiaogexing/godox-firmware-lab)
+
 # Godox iT32｜M 档解锁 1/256
 
 基于 V1.18 的非官方修改版，将普通同步下 M 档的最低可选功率从 **1/128 降至 1/256**。已实机验证 M 档 1/256 曝光正常。
